@@ -1,5 +1,0 @@
-Drop these exact photos in this folder (jpg, landscape 4:3 works best):
-newspaper.jpg, books-office-paper.jpg, cardboard-boxes.jpg, magazines.jpg,
-iron-scrap.jpg, steel-utensils.jpg, copper-wire.jpg, brass-items.jpg, aluminium-scrap.jpg,
-hard-plastic.jpg, pet-bottles.jpg, mixed-plastic.jpg,
-old-laptop.jpg, desktop-cpu.jpg, old-monitor.jpg, washing-machine.jpg, refrigerator.jpg, split-ac.jpg, old-tv.jpg, ups-battery.jpg
